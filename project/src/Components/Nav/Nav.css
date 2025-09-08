@@ -1,0 +1,31 @@
+.Nav{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    padding: 25px 0 ;
+    background-color: #F9F9F9;
+}
+.Nav input{
+    height: 35px;
+    width:400px;
+    border: 1px solid black;
+}
+.Navinput{
+    position: relative;
+}
+.Navinput img{
+    position: absolute;
+    right: 5px;
+    top: 6px;
+}
+@media(max-width:850px){
+    .Nav{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+@media(max-width:442px){
+    .Nav input{
+        width: 300px;
+    }
+}
